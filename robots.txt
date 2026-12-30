@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://SENIN-ALAN-ADIN.com/sitemap.xml

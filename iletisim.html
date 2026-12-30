@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bursa'yı Tanıyalım</title>
+        <link rel="stylesheet" href="bursa.css">
+    </head>
+    <body>
+	<button id="themeToggle" type="button" aria-label="Temayı değiştir">
+    🌙
+</button>
+        <!-- Sayfanın tamamını bir arada tutan genel kapsayıcı. -->
+        
+		<div class="sayfa-kapsayici">
+
+            <!-- Sitenin üst başlık alanı. -->
+            <header class="site-basligi">
+                <h1>Bursa'yı Tanıyalım</h1>
+                <p>Tarihi, doğası ve lezzetleriyle yeşil şehir.</p>
+            </header>
+
+            <!-- Sayfa içindeki bölümlere geçiş bağlantıları. -->
+            <nav class="ana-menu" aria-label="Sayfa bölümleri">
+                <a href="bursa.html">Bursa hakkında</a>
+                <a href="gorsel.html">Şehir görseli</a>
+                <a href="yerler.html">Gezilecek yerler</a>
+                <a href="hedefler.html">Gezi planı</a>
+                <a href="program.html">Örnek program</a>
+                <a href="iletisim.html">Gezi formu</a>
+            </nav>
+
+            <!-- Sayfanın esas içeriği. -->
+            <main>
+			<section id="iletisim" class="icerik-kutusu">
+                    <h2>Bursa gezi tercihleri</h2>
+                    <form action="#" method="get">
+                       
+						<fieldset>
+                            <legend>Gezi bilgileri</legend>
+                            <label for="ad">Adınız:</label>
+                            <input type="text" id="ad" name="ad" placeholder="Adınızı yazın" minlength="2" maxlength="40" required>
+
+                            <label for="eposta">E-posta:</label>
+                            <input type="email" id="eposta" name="eposta" placeholder="ornek@site.com" required>
+
+                            <label for="tarih">Gezi tarihi:</label>
+                            <input type="date" id="tarih" name="tarih">
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Gezi tercihleri</legend>
+                            <p>En çok hangi tür yerleri görmek istersiniz?</p>
+                            <input type="radio" id="tarihi" name="tercih" value="tarihi" checked>
+                            <label for="tarihi">Tarihi yerler</label>
+                            <input type="radio" id="doga" name="tercih" value="doga">
+                            <label for="doga">Doğa</label>
+
+                            <p>İlginizi çekenler (birden fazla seçebilirsiniz):</p>
+                            <input type="checkbox" id="yemek" name="ilgi" value="yemek">
+                            <label for="yemek">Yöresel yemekler</label>
+                            <input type="checkbox" id="muzeler" name="ilgi" value="muzeler">
+                            <label for="muzeler">Tarihi yerler</label>
+
+                            <label for="sehir">Gezmek istediğiniz ilçe:</label>
+                            <select id="sehir" name="sehir" required>
+                                <option value="">Seçiniz</option>
+                                <option value="merkez">Merkez</option>
+								<option value="osmangazi">Osmangazi</option>
+								<option value="orhangazi">Orhangazi</option>
+								<option value="nilüfer">Nilüfer</option>
+								<option value="yıldırım">Yıldırım</option>
+								<option value="gürsu">Gürsu</option>
+								<option value="inegöl">İnegöl</option>
+								<option value="iznik">İznik</option>
+                                <option value="diger">Başka bir şehir</option>
+                            </select>
+                        </fieldset>
+
+                        <label for="mesaj">Geziyle ilgili notunuz:</label>
+                        <textarea id="mesaj" name="mesaj" rows="4" cols="35" placeholder="Görmek istediğiniz yerleri yazın"></textarea>
+                        <button type="submit">Gönder</button>
+<button type="reset">Temizle</button>
+</form>
+
+<p id="tesekkurMesaji" role="status" hidden>
+    ✅ Teşekkürler! Mesajın alındı.
+</p>
+					<footer class="site-altbilgi">
+                <p>Sitenin bütün hakları Eren içindir</p>
+            </footer>
+			  </div>
+    <script src="script.js"></script>
+
+	</body>
+</html>
